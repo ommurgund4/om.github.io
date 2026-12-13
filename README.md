@@ -22,16 +22,16 @@
 
 Hi, I’m **Om Murgund**.
 
-I’m 20 years old — a self-driven individual who chose real-world experience over a conventional academic path. Leaving school early was not the end of my education; it was the beginning of learning through responsibility, discipline, and real-life experience.
+I’m 21 years old — a self-driven individual who chose real-world experience over a conventional academic path. Leaving school early was not the end of my education; it was the beginning of learning through responsibility, discipline, and real-life experience.
 
-For the past five years, I’ve worked as a driver while building myself from the ground up. Coming from a middle-class family, I learned early that money is earned through effort, growth is earned through consistency, and success is earned through patience.
+For the past five years, I’ve worked as a trader while building myself from the ground up. Coming from a middle-class family, I learned early that money is earned through effort, growth is earned through consistency, and success is earned through patience.
 
 Alongside my work, I actively develop myself in:
 
 - Stock market investing  
-- Trading and market analysis  
-- Real estate education  
-- E-commerce and AI business models  
+- Trading & market analysis  
+- machine learning & Quant Finance education  
+- programming(coding) & AI business models  
 
 I am committed to financial literacy, strategic thinking, and long-term wealth creation. My journey is not built on shortcuts or overnight results. It is built on discipline, calculated decisions, and daily improvement.
 
@@ -58,7 +58,3 @@ I am building my future step by step — with clarity, ambition, and long-term v
 
 ---
 
-## Contact
-
-📧 Email: ommurgund4@gmail.com  
-📱 Phone: +91 9307798629
