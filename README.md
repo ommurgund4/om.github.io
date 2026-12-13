@@ -30,7 +30,7 @@ Alongside my work, I actively develop myself in:
 
 - Stock market investing  
 - Trading & market analysis  
-- machine learning & Quant Finance education  
+- machine learning & Quant Finance 
 - programming(coding) & AI business models  
 
 I am committed to financial literacy, strategic thinking, and long-term wealth creation. My journey is not built on shortcuts or overnight results. It is built on discipline, calculated decisions, and daily improvement.
